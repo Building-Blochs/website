@@ -1,0 +1,61 @@
+---
+layout: default
+title: Order
+nav: buy
+description: >-
+  Order a ready-made Building Blochs sphere for your school, university or museum.
+---
+
+<header class="page-head">
+  <div class="wrap">
+    <span class="eyebrow"><span class="dot"></span>Order a sphere</span>
+    <h1>Get a ready-made Bloch Sphere</h1>
+  </div>
+</header>
+
+<section class="sec" style="padding-top:24px">
+  <div class="wrap"><div style="max-width:720px">
+    <p>Order a ready-made Building Blochs sphere: assembled, tested and calibrated,
+      ready to use in class or at an event. Tell us what you need and we will send you a quote.</p>
+
+    <!-- No form service: the button opens the visitor's own email program with a ready-made email
+         to order@building-blochs.org (forwarded by the registrar to the team and the maker). -->
+    <form id="order" class="order-form" data-to="order@building-blochs.org">
+      <label>Name <input name="Name" required></label>
+      <label>Email <input name="Email" type="email" required></label>
+      <label>Organisation <input name="Organisation" placeholder="School, university, museum, company…"></label>
+      <label>Country <input name="Country"></label>
+      <label>How many spheres <input name="Number of spheres" type="number" min="1" value="1"></label>
+      <label>Message <textarea name="Message" rows="4" placeholder="When you need them, questions…"></textarea></label>
+      <button class="btn btn-primary" type="submit">Buy a sphere</button>
+    </form>
+
+    <p style="font-size:14px;margin-top:18px">The button opens an email in your own email program; nothing is sent
+      until you press send there. Doesn't open? Email
+      <a href="mailto:order@building-blochs.org">order@building-blochs.org</a>.</p>
+  </div></div>
+</section>
+
+<style>
+  .order-form { display: grid; gap: 14px; margin-top: 24px; }
+  .order-form label { display: grid; gap: 6px; font-weight: 600; }
+  .order-form input, .order-form textarea {
+    font: inherit; font-weight: 400; padding: 10px 12px; border: 2px solid var(--ink); border-radius: 10px;
+    background: var(--card); color: var(--ink); width: 100%; box-sizing: border-box; }
+  .order-form button { justify-self: start; border: 0; cursor: pointer; font-size: 18px; }
+</style>
+
+<script>
+  document.getElementById('order').addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var f = ev.target, lines = [];
+    for (var i = 0; i < f.elements.length; i++) {
+      var el = f.elements[i];
+      if (el.name && el.value) lines.push(el.name + ': ' + el.value);
+    }
+    var org = f.elements['Organisation'].value;
+    window.location.href = 'mailto:' + f.dataset.to +
+      '?subject=' + encodeURIComponent('Building Blochs order' + (org ? ' – ' + org : '')) +
+      '&body=' + encodeURIComponent('Hello,\n\nI would like to order Building Blochs spheres.\n\n' + lines.join('\n') + '\n');
+  });
+</script>
