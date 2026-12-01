@@ -382,8 +382,8 @@ table.bb .grp td { background: var(--paper); font-family: var(--font-mono); font
 @media (max-width: 900px) {
   .wrap { padding: 0 22px; }
   .nav-links { gap: 16px; }
-  .nav-links a:not(.pill) { display: none; }
-  .nav-links a.menu { display: inline-flex; }
+  .site-nav .wrap { flex-wrap: wrap; row-gap: 12px; }
+  .nav-links { width: 100%; flex-wrap: wrap; row-gap: 8px; }
   .hero { padding: 40px 0 10px; }
   .hero .wrap { grid-template-columns: 1fr; gap: 24px; }
   .hero h1 { font-size: 46px; }

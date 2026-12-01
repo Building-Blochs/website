@@ -63,6 +63,53 @@ nav: home
   </div>
 </section>
 
+<!-- ABOUT THE PROJECT -->
+<section class="sec" id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="sec-kicker">About the project</div>
+        <h2>Who is behind it</h2>
+      </div>
+    </div>
+    <div class="soft-row about-row">
+      <div class="soft">
+        <div>
+          <h4>The hardware</h4>
+          <p>The sphere and its motorised base were developed at the University of Amsterdam, with a grant from
+            the Quantum Software Consortium (QSC) and in-kind collaboration of QuSoft. They are made in Amsterdam:
+            Building Blochs is a project of the Quantum Experience.</p>
+          <a class="lk red" href="https://qdnlamsterdam.nl/experience" target="_blank" rel="noopener">qdnlamsterdam.nl/experience &#8599;</a>
+          <div class="logos">
+            <img src="assets/logos/uva.svg" alt="University of Amsterdam" style="height:22px" />
+            <img src="assets/logos/qsc.svg" alt="Quantum Software Consortium" />
+            <img src="assets/logos/qusoft.svg" alt="QuSoft" />
+          </div>
+        </div>
+      </div>
+      <div class="soft">
+        <div>
+          <h4>The software</h4>
+          <p>The Fish Game is a collaboration with LiS, Leiden University and The Hague University of Applied Sciences.</p>
+          <a class="lk" style="color:var(--blue)" href="https://blochfish.netlify.app/" target="_blank" rel="noopener">blochfish.netlify.app &#8599;</a>
+          <div class="logos">
+            <img src="assets/logos/lis.svg" alt="LiS" />
+            <img src="assets/logos/leiden-university.png" alt="Leiden University" style="height:48px" />
+            <img src="assets/logos/the-hague-university.svg" alt="The Hague University of Applied Sciences" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<style>
+  .about-row .soft { align-items: flex-start; }
+  .about-row .soft:hover { transform: none; }
+  .about-row .logos { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; margin-top: 20px;
+    padding-top: 18px; border-top: 1.5px solid var(--line); }
+  .about-row .logos img { height: 40px; width: auto; max-width: 100%; }
+</style>
+
 <!-- WHAT IS A BLOCH SPHERE (dark strip) -->
 <section class="sec">
   <div class="wrap">
@@ -245,7 +292,7 @@ nav: home
         <span class="badge" style="background:var(--blue)">&#9685;</span>
         <div>
           <h4>Fish Game</h4>
-          <p>A puzzle game developed by qTLC Leiden. Play straight in the browser, no install.</p>
+          <p>A puzzle game made with LiS, Leiden University and The Hague University of Applied Sciences. Play straight in the browser, no install.</p>
           <span class="lk" style="color:var(--blue)">blochfish.netlify.app &#8599;</span>
         </div>
       </a>

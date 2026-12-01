@@ -27,12 +27,19 @@ description: >-
       <label>Country <input name="Country"></label>
       <label>How many spheres <input name="Number of spheres" type="number" min="1" value="1"></label>
       <label>Message <textarea name="Message" rows="4" placeholder="When you need them, questions…"></textarea></label>
-      <button class="btn btn-primary" type="submit">Buy a sphere</button>
+      <button class="btn btn-primary" type="submit">Order a sphere</button>
     </form>
 
     <p style="font-size:14px;margin-top:18px">The button opens an email in your own email program; nothing is sent
       until you press send there. Doesn't open? Email
       <a href="mailto:order@building-blochs.org">order@building-blochs.org</a>.</p>
+
+    <div id="order-fallback" class="order-fallback" hidden>
+      <p><strong>No email opened?</strong> Copy this text and send it to
+        <a href="mailto:order@building-blochs.org">order@building-blochs.org</a>:</p>
+      <textarea id="order-text" rows="9" readonly></textarea>
+      <button class="btn btn-ghost" type="button" id="order-copy">Copy text</button>
+    </div>
   </div></div>
 </section>
 
@@ -43,6 +50,11 @@ description: >-
     font: inherit; font-weight: 400; padding: 10px 12px; border: 2px solid var(--ink); border-radius: 10px;
     background: var(--card); color: var(--ink); width: 100%; box-sizing: border-box; }
   .order-form button { justify-self: start; border: 0; cursor: pointer; font-size: 18px; }
+  .order-fallback { display: grid; gap: 10px; margin-top: 20px; }
+  .order-fallback[hidden] { display: none; }
+  .order-fallback textarea { font: inherit; font-size: 14px; padding: 10px 12px; border: 2px solid var(--ink);
+    border-radius: 10px; background: var(--card); color: var(--ink); width: 100%; box-sizing: border-box; }
+  .order-fallback button { justify-self: start; border: 0; cursor: pointer; }
 </style>
 
 <script>
@@ -54,8 +66,19 @@ description: >-
       if (el.name && el.value) lines.push(el.name + ': ' + el.value);
     }
     var org = f.elements['Organisation'].value;
+    var subject = 'Building Blochs order' + (org ? ' – ' + org : '');
+    var body = 'Hello,\n\nI would like to order Building Blochs spheres.\n\n' + lines.join('\n') + '\n';
+    // Fallback for phones without a mail app or in-app browsers that block mailto: show the text to copy.
+    document.getElementById('order-text').value = 'To: ' + f.dataset.to + '\nSubject: ' + subject + '\n\n' + body;
+    document.getElementById('order-fallback').hidden = false;
     window.location.href = 'mailto:' + f.dataset.to +
-      '?subject=' + encodeURIComponent('Building Blochs order' + (org ? ' – ' + org : '')) +
-      '&body=' + encodeURIComponent('Hello,\n\nI would like to order Building Blochs spheres.\n\n' + lines.join('\n') + '\n');
+      '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  });
+  document.getElementById('order-copy').addEventListener('click', function () {
+    var t = document.getElementById('order-text');
+    t.select();
+    var done = function () { document.getElementById('order-copy').textContent = 'Copied!'; };
+    if (navigator.clipboard) navigator.clipboard.writeText(t.value).then(done, function () { document.execCommand('copy'); done(); });
+    else { document.execCommand('copy'); done(); }
   });
 </script>

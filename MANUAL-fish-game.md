@@ -5,10 +5,10 @@ heading: Fish Game
 permalink: /manual-fish-game.html
 eyebrow: Software · Fish Game manual
 description: >-
-  Manual for the Bloch-sphere Fish Game, a browser puzzle developed by qTLC
-  Leiden. Coming soon.
+  Manual for the Bloch-sphere Fish Game, a browser puzzle made with LiS, Leiden
+  University and The Hague University of Applied Sciences. Coming soon.
 lede: >-
-  A browser puzzle game for the Orb, developed by qTLC Leiden.
+  A browser puzzle game for the Orb, made with LiS, Leiden University and The Hague University of Applied Sciences.
 related:
   - label: "QX Orb game manual →"
     url: "manual-qx-orb.html"
