@@ -9,7 +9,7 @@ description: >-
   state vectors, Pauli matrices, unitary rotations and non-commutativity.
 lede: >-
   A deeper, hands-on session for STEM students who are comfortable with
-  vectors, matrices and complex numbers. The value of the Orb is to make
+  vectors, matrices and complex numbers. The value of the sphere is to make
   geometrical rotations visible.
 meta:
   - k: Time
@@ -20,7 +20,7 @@ meta:
     v: "Linear algebra"
   - k: You need
     items:
-      - The Orb
+      - The sphere
       - A PC running QX Orb
       - A game controller + large screen
       - A whiteboard (optional)
@@ -41,7 +41,7 @@ With this audience you can drop the analogies and use the real machinery.
 > numbers, one normalisation, and a global phase we can't observe — that's
 > **two real degrees of freedom**, which is exactly the surface of a sphere."
 
-Write the standard parametrisation and tie each part to the Orb:
+Write the standard parametrisation and tie each part to the sphere:
 
 > $$\lvert\psi\rangle = \cos\tfrac{\theta}{2}\,\lvert 0\rangle + e^{i\varphi}\sin\tfrac{\theta}{2}\,\lvert 1\rangle$$
 >
@@ -63,7 +63,7 @@ Each Pauli squares to the identity, $\sigma_k^2 = I$, and they anticommute. A ro
 
 > $$R_{\mathbf{n}}(\theta) = \exp\!\left(-i\,\tfrac{\theta}{2}\,\mathbf{n}\cdot\boldsymbol{\sigma}\right) = \cos\tfrac{\theta}{2}\,\mathbf{I} - i\sin\tfrac{\theta}{2}\,(\mathbf{n}\cdot\boldsymbol{\sigma}).$$
 
-This is the key formula to write on the board. It is an **interpolation** between two limits, both visible on the Orb:
+This is the key formula to write on the board. It is an **interpolation** between two limits, both visible on the sphere:
 
 > - **$\theta = 0$:** $R = \mathbf{I}$, the identity — the arrow doesn't move.
 > - **$\theta = \pi$:** $R = -i\,(\mathbf{n}\cdot\boldsymbol{\sigma})$, which up to a global phase is just the Pauli itself — a full 180° flip about $\mathbf{n}$.
@@ -96,6 +96,6 @@ arrow lands in different places.
 > physical. That non-commutativity is exactly what gives quantum circuits their
 > structure — and, with more qubits, their power."
 
-Close by naming what the Orb *doesn't* show: measurement (it never collapses
+Close by naming what the sphere *doesn't* show: measurement (it never collapses
 the arrow), and entanglement (one qubit's two real parameters are the whole
 sphere — add a second qubit and there's no 3D ball any more).

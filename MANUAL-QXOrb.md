@@ -41,7 +41,7 @@ terminal window:
 ```bash
 python app.py            # normal use, with hardware connected
 python app.py test       # debug mode, no hardware required
-python app.py --invert-y-axis   # for left-handed Orbs (e.g. the CWI unit)
+python app.py --invert-y-axis   # for left-handed spheres (e.g. the CWI unit)
 ```
 
 Then open the URL Flask prints (usually `http://127.0.0.1:5000`) in a browser.

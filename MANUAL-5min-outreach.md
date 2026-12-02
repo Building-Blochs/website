@@ -19,7 +19,7 @@ meta:
     v: "1–15"
   - k: You need
     items:
-      - The Orb
+      - The sphere
       - A PC running QX Orb
       - A game controller (recommended)
       - A large screen, so the crowd can follow along

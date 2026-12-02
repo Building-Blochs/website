@@ -8,7 +8,7 @@ description: >-
   Manual for the Bloch-sphere Fish Game, a browser puzzle made with LiS, Leiden
   University and The Hague University of Applied Sciences. Coming soon.
 lede: >-
-  A browser puzzle game for the Orb, made with LiS, Leiden University and The Hague University of Applied Sciences.
+  A browser puzzle game for the sphere, made with LiS, Leiden University and The Hague University of Applied Sciences.
 related:
   - label: "QX Orb game manual →"
     url: "manual-qx-orb.html"
